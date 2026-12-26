@@ -39,4 +39,4 @@
 
 ## Contact
 
-[support@veycall.com](mailto:support@veycall.com) · [YouTube](https://www.youtube.com/@veycallai) · [TikTok](https://www.tiktok.com/@veycallai) · [Facebook](https://www.facebook.com/veycallai)
+[support@veycall.com](mailto:support@veycall.com) · [YouTube](https://www.youtube.com/@veycallai) · [TikTok](https://www.tiktok.com/@veycallai) · [Facebook](https://www.facebook.com/veycallai) · [X](https://x.com/veycallai)
